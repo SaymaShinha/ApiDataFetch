@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 function YoutubeApi(){
     const [data, setData] = useState([]);
 
-    const key = "AIzaSyAMRnxDi6OZek9jEbuiJHws2a8VcDtmD0w";
+    const key = "";
 
     const url =
       "https://www.googleapis.com/youtube/v3/search?part=snippet&q=reactjs&type=video&maxResults=5&key=";
