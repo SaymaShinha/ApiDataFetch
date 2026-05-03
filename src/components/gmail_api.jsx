@@ -10,7 +10,7 @@ function GmailApi() {
   useEffect(() => {
     const tokenClient = window.google.accounts.oauth2.initTokenClient({
       client_id:
-        "900236669858-uecdagtvik8gb47cqqinrn38qe0aiaee.apps.googleusercontent.com",
+        "",
       scope: "https://www.googleapis.com/auth/gmail.readonly",
       callback: (resp) => {
         setToken(resp.access_token);
